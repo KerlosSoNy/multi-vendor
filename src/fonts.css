@@ -1,0 +1,47 @@
+@font-face {
+  font-family: "Neo Sans Arabic";
+  src: url("/fonts/neo-sans-arabic/NeoSansArabicLight.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Neo Sans Arabic";
+  src: url("/fonts/neo-sans-arabic/NeoSansArabicRegular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Neo Sans Arabic";
+  src: url("/fonts/neo-sans-arabic/NeoSansArabicMedium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Neo Sans Arabic";
+  src: url("/fonts/neo-sans-arabic/NeoSansArabicBold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Neo Sans Arabic";
+  src: url("/fonts/neo-sans-arabic/NeoSansArabicBlack.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Neo Sans Arabic";
+  src: url("/fonts/neo-sans-arabic/NeoSansArabicUltra.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
